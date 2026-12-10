@@ -1,0 +1,31 @@
+# Database cục bộ
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# File cấu hình & bảo mật
+.env
+*.env.local
+appsettings.Development.json
+
+# Thư mục thư viện
+node_modules/
+vendor/
+venv/
+.venv/
+packages/
+.gradle/
+
+# File biên dịch & IDE
+bin/
+obj/
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
