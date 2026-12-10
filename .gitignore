@@ -29,3 +29,9 @@ __pycache__/
 .idea/
 *.user
 *.suo
+
+# Android Studio
+build/
+local.properties
+*.apk
+*.aab
