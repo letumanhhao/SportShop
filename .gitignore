@@ -30,8 +30,9 @@ __pycache__/
 *.user
 *.suo
 
-# Android Studio
+# Android Studio & Kotlin
 build/
+.kotlin/
 local.properties
 *.apk
 *.aab
